@@ -1,0 +1,20 @@
+/* Optional scene, material and edge assets. Copy background/ and decoration/ alongside. */
+.ef .ef-scene{position:relative;isolation:isolate;background:#181c1f;overflow:hidden}
+.ef .ef-scene .ef-landscape{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 50%;pointer-events:none}
+.ef .ef-scene:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0007,transparent 29%,transparent 64%,#0004)}
+.ef .ef-scene>:is(.overlay,.ef-hud,.ef-scene-content){z-index:1}
+.ef .ef-scene-content{position:relative}
+.ef .ef-texture{position:relative;isolation:isolate}
+.ef .ef-texture:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:var(--texture-opacity,.35)}
+.ef [data-pattern=survey]:before{background:url("background/survey-grid.svg") repeat}
+.ef [data-pattern=dot]:before{background:url("background/dot-field.svg") repeat}
+.ef [data-pattern=contours]:before{background:url("background/contours.svg") right bottom / auto 100% no-repeat}
+.ef [data-pattern=hatch]:before{background:url("background/hatch.svg") repeat}
+.ef .ef-trim{background-image:url("decoration/dialog-edge.svg");background-repeat:no-repeat;background-position:right bottom;padding-bottom:30px}
+.ef .ef-strip{height:3px;display:block;background:url("decoration/window-strip.svg") center / 100% 100% no-repeat;width:min(320px,100%)}
+.ef .ef-ruler{height:15px;background:url("decoration/ruler.svg") repeat-x}
+.ef .ef-frame{position:relative}
+.ef .ef-frame:before,.ef .ef-frame:after{content:"";width:38px;height:38px;position:absolute;pointer-events:none;background:url("decoration/bracket.svg") center / contain no-repeat}
+.ef .ef-frame:before{left:8px;top:8px}
+.ef .ef-frame:after{right:8px;bottom:8px;transform:rotate(180deg)}
+@media(forced-colors:active){.ef .ef-texture:before,.ef .ef-frame:before,.ef .ef-frame:after{display:none}.ef .ef-trim{background-image:none}}

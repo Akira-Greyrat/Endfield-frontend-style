@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round"><title>控制核心</title>
+<defs>
+<linearGradient id="chip-metal" x2="1" y2="0"><stop offset="0" stop-color="#8596a8"/><stop offset="0.2" stop-color="#f8fbfc"/><stop offset="0.4" stop-color="#c5cfd8"/><stop offset="0.6" stop-color="#899bad"/><stop offset="0.8" stop-color="#4a5a6b"/><stop offset="1" stop-color="#8795a9"/></linearGradient>
+<linearGradient id="chip-edge" x2=".74" y2="1"><stop offset="0" stop-color="#e8f5ff"/><stop offset="0.333" stop-color="#90a1af"/><stop offset="0.667" stop-color="#48586c"/><stop offset="1" stop-color="#66788b"/></linearGradient>
+<linearGradient id="chip-graphite" x2=".74" y2="1"><stop offset="0" stop-color="#515e6c"/><stop offset="0.5" stop-color="#303d4c"/><stop offset="1" stop-color="#18212d"/></linearGradient>
+<linearGradient id="chip-gold" x2=".74" y2="1"><stop offset="0" stop-color="#fff4af"/><stop offset="0.5" stop-color="#efb347"/><stop offset="1" stop-color="#a3611a"/></linearGradient>
+<radialGradient id="chip-glass" cx=".38" cy=".28" r=".77"><stop offset="0" stop-color="#ffffff"/><stop offset="0.333" stop-color="#c596ff"/><stop offset="0.667" stop-color="#572cb6"/><stop offset="1" stop-color="#151d38"/></radialGradient>
+</defs>
+<g transform="translate(128 130) scale(1 .86) rotate(38)">
+<path d="M-68 -84H68l16 16V68l-16 16H-68l-16 -16V-68Z" fill="url(#chip-graphite)" stroke="#111820" stroke-width="4"/>
+<g transform="rotate(0)">
+<path d="M-56 -98H-50l2 2V-75l-2 2H-56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-57 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-40 -98H-34l2 2V-75l-2 2H-40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-41 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-24 -98H-18l2 2V-75l-2 2H-24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-25 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-8 -98H-2l2 2V-75l-2 2H-8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-9 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M8 -98H14l2 2V-75l-2 2H8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M7 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M24 -98H30l2 2V-75l-2 2H24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M23 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M40 -98H46l2 2V-75l-2 2H40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M39 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M56 -98H62l2 2V-75l-2 2H56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M55 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-65 -76H65L59 -69H-60Z" fill="url(#chip-edge)"/>
+<path d="M-36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M-18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M0 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="0" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<ellipse cx="-65" cy="-65" rx="5" ry="5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M-67.5 -62.5l5 -5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+</g>
+<g transform="rotate(90)">
+<path d="M-56 -98H-50l2 2V-75l-2 2H-56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-57 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-40 -98H-34l2 2V-75l-2 2H-40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-41 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-24 -98H-18l2 2V-75l-2 2H-24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-25 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-8 -98H-2l2 2V-75l-2 2H-8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-9 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M8 -98H14l2 2V-75l-2 2H8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M7 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M24 -98H30l2 2V-75l-2 2H24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M23 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M40 -98H46l2 2V-75l-2 2H40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M39 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M56 -98H62l2 2V-75l-2 2H56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M55 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-65 -76H65L59 -69H-60Z" fill="url(#chip-edge)"/>
+<path d="M-36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M-18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M0 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="0" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<ellipse cx="-65" cy="-65" rx="5" ry="5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M-67.5 -62.5l5 -5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+</g>
+<g transform="rotate(180)">
+<path d="M-56 -98H-50l2 2V-75l-2 2H-56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-57 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-40 -98H-34l2 2V-75l-2 2H-40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-41 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-24 -98H-18l2 2V-75l-2 2H-24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-25 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-8 -98H-2l2 2V-75l-2 2H-8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-9 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M8 -98H14l2 2V-75l-2 2H8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M7 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M24 -98H30l2 2V-75l-2 2H24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M23 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M40 -98H46l2 2V-75l-2 2H40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M39 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M56 -98H62l2 2V-75l-2 2H56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M55 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-65 -76H65L59 -69H-60Z" fill="url(#chip-edge)"/>
+<path d="M-36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M-18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M0 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="0" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<ellipse cx="-65" cy="-65" rx="5" ry="5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M-67.5 -62.5l5 -5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+</g>
+<g transform="rotate(270)">
+<path d="M-56 -98H-50l2 2V-75l-2 2H-56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-57 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-40 -98H-34l2 2V-75l-2 2H-40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-41 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-24 -98H-18l2 2V-75l-2 2H-24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-25 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-8 -98H-2l2 2V-75l-2 2H-8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M-9 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M8 -98H14l2 2V-75l-2 2H8l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M7 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M24 -98H30l2 2V-75l-2 2H24l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M23 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M40 -98H46l2 2V-75l-2 2H40l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M39 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M56 -98H62l2 2V-75l-2 2H56l-2 -2V-96Z" fill="url(#chip-gold)" stroke="#111820" stroke-width="2"/>
+<path d="M55 -94h8" fill="none" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-65 -76H65L59 -69H-60Z" fill="url(#chip-edge)"/>
+<path d="M-36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M-18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="-18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M0 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="0" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M18 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="18" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<path d="M36 -66v6l5 5v10" fill="none" stroke="#c596ff" stroke-width="1.6"/>
+<ellipse cx="36" cy="-66" rx="2.2" ry="2.2" fill="url(#chip-gold)"/>
+<ellipse cx="-65" cy="-65" rx="5" ry="5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M-67.5 -62.5l5 -5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+</g>
+<path d="M-43 -53H43l10 10V43l-10 10H-43l-10 -10V-43Z" fill="url(#chip-metal)" stroke="#111820" stroke-width="3"/>
+<path d="M-37 -45H37l8 8V37l-8 8H-37l-8 -8V-37Z" fill="#111820" stroke="#f6f9f9" stroke-width="1.5"/>
+<path d="M-29 -37H29l8 8V29l-8 8H-29l-8 -8V-29Z" fill="url(#chip-glass)" stroke="#c596ff" stroke-width="2.5"/>
+<path d="M-36 -29 -28 -36H30L-36 16Z" fill="#f6f9f9" opacity="0.26"/>
+<path d="M-24 0 0 -24 24 0 0 24Z" fill="#111820" stroke="#c596ff" stroke-width="2"/>
+<path d="M-11 0 0 -11 11 0 0 11Z" fill="#f6f9f9"/>
+</g>
+</svg>

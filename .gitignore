@@ -1,0 +1,16 @@
+/build/
+/sdk/
+**/__pycache__/
+*.pyc
+*.ppm
+*.obj
+*.pdb
+*.dll
+*.exe
+*.lib
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+node_modules/
+/references/research.md

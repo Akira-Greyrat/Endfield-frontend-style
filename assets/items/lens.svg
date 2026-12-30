@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round"><title>光学透镜</title>
+<defs>
+<linearGradient id="lens-shell" x2=".74" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.333" stop-color="#e6eced"/><stop offset="0.667" stop-color="#b6c3ce"/><stop offset="1" stop-color="#8495a7"/></linearGradient>
+<linearGradient id="lens-graphite" x2=".74" y2="1"><stop offset="0" stop-color="#515e6c"/><stop offset="0.5" stop-color="#303d4c"/><stop offset="1" stop-color="#18212d"/></linearGradient>
+<linearGradient id="lens-band" x2="1" y2="0"><stop offset="0" stop-color="#293341"/><stop offset="0.2" stop-color="#657382"/><stop offset="0.4" stop-color="#323e4e"/><stop offset="0.6" stop-color="#192330"/><stop offset="0.8" stop-color="#101620"/><stop offset="1" stop-color="#424e5d"/></linearGradient>
+<linearGradient id="lens-signal" x2=".74" y2="1"><stop offset="0" stop-color="#fff6c2"/><stop offset="0.333" stop-color="#56f6c8"/><stop offset="0.667" stop-color="#56f6c8"/><stop offset="1" stop-color="#007376"/></linearGradient>
+<radialGradient id="lens-optic" cx=".38" cy=".28" r=".77"><stop offset="0" stop-color="#a5fff0"/><stop offset="0.25" stop-color="#2edbc5"/><stop offset="0.5" stop-color="#097c87"/><stop offset="0.75" stop-color="#153058"/><stop offset="1" stop-color="#0c1a30"/></radialGradient>
+</defs>
+<g transform="rotate(-31 128 128)">
+<ellipse cx="128" cy="148" rx="98" ry="85" fill="url(#lens-band)" stroke="#111820" stroke-width="4"/>
+<path d="M222.033 152.097v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M219.152 163.947v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M214.415 175.31v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M207.919 185.954v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M199.796 195.663v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M190.212 204.239v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M179.361 211.507v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M167.464 217.319v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M154.765 221.557v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M141.52 224.135v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M128 225v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M114.48 224.135v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M101.235 221.557v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M88.536 217.319v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M76.639 211.507v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M65.788 204.239v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M56.204 195.663v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M48.081 185.954v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M41.585 175.31v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M36.848 163.947v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<path d="M33.967 152.097v-21" fill="none" stroke="#9eafbf" stroke-width="3" opacity="0.65"/>
+<ellipse cx="128" cy="123" rx="99" ry="86" fill="url(#lens-signal)" stroke="#111820" stroke-width="3"/>
+<ellipse cx="128" cy="111" rx="100" ry="87" fill="url(#lens-shell)" stroke="#111820" stroke-width="4"/>
+<ellipse cx="128" cy="111" rx="91" ry="79" fill="url(#lens-graphite)" stroke="#111820" stroke-width="2"/>
+<g transform="translate(128 111) scale(1 .865)">
+<g transform="rotate(0)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(10)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(20)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(30)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(40)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(50)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(60)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(70)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(80)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(90)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(100)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(110)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(120)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(130)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(140)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(150)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(160)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(170)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(180)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(190)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(200)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(210)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(220)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(230)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(240)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(250)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(260)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(270)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(280)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(290)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(300)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(310)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(320)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(330)">
+<path d="M0 -86v8" fill="none" stroke="#56f6c8" stroke-width="3"/>
+</g>
+<g transform="rotate(340)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<g transform="rotate(350)">
+<path d="M0 -86v3" fill="none" stroke="#9eafbf" stroke-width="1.5"/>
+</g>
+<ellipse cx="0" cy="0" rx="72" ry="72" fill="url(#lens-band)" stroke="#111820" stroke-width="4"/>
+<ellipse cx="0" cy="0" rx="62" ry="62" fill="url(#lens-optic)" stroke="#56f6c8" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="48" fill="none" stroke="#f6f9f9" stroke-width="1" opacity="0.4"/>
+<ellipse cx="4" cy="6" rx="30" ry="30" fill="#12243f" stroke="#007376" stroke-width="2"/>
+<ellipse cx="7" cy="9" rx="20" ry="20" fill="#081626" stroke="#9eafbf" stroke-width="1"/>
+<path d="M-54 -14A56 56 0 0 1 20 -52L-42 9Z" fill="#f6f9f9" opacity="0.32"/>
+<ellipse cx="-22" cy="-26" rx="17" ry="11" fill="#f6f9f9" opacity="0.8"/>
+<ellipse cx="-4" cy="-14" rx="5" ry="5" fill="#f6f9f9"/>
+<path d="M-14 50Q27 58 49 17" fill="none" stroke="#56f6c8" stroke-width="6" opacity="0.75"/>
+</g>
+</g>
+</svg>

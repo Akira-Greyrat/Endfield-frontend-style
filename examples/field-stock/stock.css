@@ -1,0 +1,69 @@
+body{margin:0;min-height:100vh}
+.wrap{width:min(1160px,92%);margin:auto}
+h1,h2,h3,p{margin:0}h2{font-size:21px}h3{font-size:16px}
+button,a,summary,label.file{touch-action:manipulation}
+button,a{color:inherit}
+a{text-decoration:none}button{border:0;background:none}
+header{background:#18191a;color:#eee;border-top:3px solid var(--key)}
+header .wrap,header b,nav,.line,.row,.filters{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header .wrap,.line,.row{justify-content:space-between}
+header b{font-size:20px;font-weight:850}
+header .wrap{min-height:76px;padding:8px 0}
+nav a{padding:11px 15px;font-weight:700}
+nav a[aria-current]{background:var(--key);color:#141414;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+header :is(a,select,button):focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+select{padding:9px 12px;background:var(--panel);border:1px solid var(--line);min-height:42px}
+header select{background:#303134;border-color:#555;color:white}
+header button{padding:10px}
+.heading{margin:34px 0 24px}
+h1[tabindex]:focus{outline:none}
+.hero{background:linear-gradient(90deg,#111416f5,#111416ab 38%,transparent 75%),url("../../assets/background/relay.png") center 51%/cover,#191a1d;color:white;padding:clamp(22px,4vw,48px)}
+[data-theme=dark] .hero{background-image:linear-gradient(90deg,#111416f5,#111416ab 38%,transparent 75%),url("../../assets/background/turbine.png")}
+.code{font:700 13px var(--mono);letter-spacing:.14em;color:var(--key)}
+.hero-info{max-width:350px}.hero h2{margin-top:14px;font-size:16px}
+.hero strong{font:700 clamp(40px,6vw,78px)/1.2 var(--mono);overflow-wrap:anywhere}
+.meter{height:7px;background:#757c7f;margin:18px 0 12px}
+.meter i{display:block;height:100%;background:var(--key)}
+#status{font-size:13px;text-shadow:0 1px 3px #111}
+.ef .ef-stats{margin:32px 0}
+.pair,.inventory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+article,aside{background:var(--panel);padding:clamp(16px,2.6vw,32px);border-top:3px solid var(--ink)}
+article>div:first-child{margin-bottom:14px}
+.link{display:inline-block;font-size:14px;font-weight:700;padding:10px 4px;text-decoration:underline;text-underline-offset:4px}
+.link:hover{color:var(--mark)}
+.row{width:100%;text-align:left;border-top:1px solid var(--line);padding:15px 0;overflow-wrap:anywhere}
+.row small{display:block;font:12px/1.8 var(--mono);color:var(--muted)}
+.row b{font:700 17px var(--mono)}button.row:hover,a.row:hover,summary.row:hover{background:var(--sunken)}
+.bad,.error{color:var(--danger)}.muted,footer{color:var(--muted)}
+.filters{margin-bottom:14px}.filters label:first-child{flex:1;min-width:min(220px,100%)}
+.inventory{grid-template-columns:minmax(0,1fr) minmax(260px,28%);margin-top:10px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,166px),1fr));gap:12px}
+#cards button{display:grid;text-align:left;border:1px solid var(--line);background:var(--panel);padding:13px;overflow-wrap:anywhere}
+#cards button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 -5px var(--key)}
+#cards button:hover{background:var(--sunken)}
+#cards img{justify-self:center;width:88px}
+#cards small{font:13px var(--mono);color:var(--muted)}
+#cards strong{margin:4px 0}
+#pages{margin-top:16px}
+aside{position:sticky;top:16px;overflow-wrap:anywhere}
+.product{background:url("../../assets/decoration/energy-ring.svg") center/158px 158px no-repeat;height:184px;display:grid;place-items:center}
+.balance{display:block;font-size:26px;margin:12px 0}
+aside h3{margin:26px 0 10px;border-top:1px solid var(--line);padding-top:12px}
+aside .line{font-size:13px}
+form,label:not(.ef-choice,.file){display:grid;gap:6px}
+form{gap:16px;margin-top:20px}
+form .pair{gap:12px}
+.ef #lines{font:16px/1.6 var(--mono);resize:vertical}
+#preview,.muted,#explain{margin:16px 0}
+details{padding-bottom:8px;overflow-wrap:anywhere}
+summary{cursor:pointer}summary:before{content:"＋"}details[open] summary:before{content:"−"}summary span{flex:1}
+details .row:not(summary){padding:7px 12px;background:var(--sunken)}
+footer.line{margin:34px 0 0;padding:18px 0 36px;border-top:1px solid var(--line);font-size:13px}
+.file{position:relative;overflow:hidden;cursor:pointer}
+.file:focus-within{outline:2px solid var(--ink)}.file input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+#warning{padding:15px;color:var(--danger);background:var(--panel);border-left:3px solid}
+#toast:not(:empty){background:var(--ink);color:var(--panel);padding:14px 22px;position:fixed;bottom:16px;left:50%;transform:translateX(-50%);width:max-content;max-width:92%;border-left:6px solid var(--key);z-index:3}
+@media(max-width:920px){nav{order:3;width:100%;justify-content:space-between;gap:0}nav a{flex:1;text-align:center;padding:10px 3px}header b{font-size:17px;gap:6px}header b img{width:28px}.ef .heading{margin-top:20px}}
+@media(max-width:760px){.pair,.inventory{grid-template-columns:minmax(0,1fr)}form .pair{grid-template-columns:1fr 1fr}.hero-info{background:#11141688;padding:12px}.ef .ef-stats{display:grid;grid-template-columns:1fr 1fr}.ef #cards{grid-template-columns:repeat(2,minmax(0,1fr))}aside{position:static}header .wrap{gap:4px}header select{font-size:13px;padding-inline:5px}header button{padding-inline:4px}}
+@media(max-width:370px){header b img{display:none}.ef .ef-action{padding-inline:12px}}
+@media(forced-colors:active){nav [aria-current],#cards button[aria-pressed=true]{outline:3px solid Highlight}}

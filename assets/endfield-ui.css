@@ -1,0 +1,84 @@
+/* Optional v1.2 components. Load after endfield.css. */
+.ef{
+ --raised:var(--panel);--sunken:color-mix(in srgb,var(--ink) 6%,var(--panel));
+ --inverse:var(--ink);--inverse-ink:var(--panel);
+ --success:#006539;--warning:#994200;--info:#135d83;
+ --ef-tap:50ms;--ef-fade:200ms;--ef-slide:300ms;--ef-fill:600ms
+}
+.ef[data-theme=dark]{--success:#54e699;--warning:#ffa061;--info:#6ccbf8}
+.ef [data-surface=web]{--raised:var(--panel);background:var(--raised);color:var(--ink)}
+.ef [data-surface=cloud]{--brand:#fff100;--action:#f2e200;--ink:white;--muted:#eee;color:white;background:#191a1e}
+.ef [data-surface=promo]{--poster:var(--key);background:var(--poster);color:#141414;--ink:#141414}
+.ef .ef-inverse{background:var(--inverse);color:var(--inverse-ink)}
+.ef .ef-action{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 18px;font:700 14px var(--sans);border:none;border-radius:4px;background:#383838;color:white;text-decoration:none;transition:background-color var(--ef-fade),transform var(--ef-tap)}
+.ef .ef-action.primary{background:var(--action,var(--key));color:#141414}
+.ef .ef-action.light{color:#141414;background:#eee}
+.ef .ef-action.back{background-image:repeating-linear-gradient(-55deg,#fff1 0 1px,transparent 1px 5px)}
+.ef .ef-action.back:before{content:"←";font-size:18px}
+.ef .ef-action.pill,.ef [data-surface=cloud] .ef-action{border-radius:48px;padding-inline:22px;min-height:48px}
+.ef .ef-action .ef-icon{box-sizing:content-box;border-right:1px solid currentColor;padding-right:10px;width:16px;height:16px}
+.ef .ef-action:active:not(:disabled){transform:translateY(1px)}
+@media(hover:hover){
+ .ef .ef-action:not(.primary,.light,:disabled):hover{background-color:#505050}
+ .ef .ef-action.primary:not(:disabled):hover{background:color-mix(in srgb,var(--action,var(--key)),black 8%)}
+ .ef .ef-action.light:not(:disabled):hover{background:white}
+}
+.ef .ef-chapter{display:flex;gap:10px;align-items:center;font:700 clamp(18px,2.3vw,32px)/1 Arial,sans-serif}
+.ef .ef-chapter i{font-style:normal;width:3.2em;overflow:hidden;display:block}
+.ef .ef-chapter b{display:block;text-align:right;padding-right:.25em;color:#191919;background:#d9d9d9;animation:ef-slide var(--ef-slide) ease-out both}
+.ef .ef-chapter b:after{content:"↘";display:inline-block;animation:ef-turn var(--ef-slide) .1s ease-out both}
+.ef .ef-chapter span,.ef .ef-chapter+h2{animation:ef-appear var(--ef-slide) .2s ease-out both}
+.ef .ef-ghost{pointer-events:none;user-select:none;position:absolute;right:0;top:0;font:900 clamp(48px,8vw,110px)/1 Arial;color:transparent;-webkit-text-stroke:1px var(--line);z-index:-1}
+.ef .ef-bracket-title:before,.ef .ef-bracket-title:after{content:"[";color:var(--muted);margin-right:.3em;font-weight:400}
+.ef .ef-bracket-title:after{content:"]";margin:0 0 0 .3em}
+.ef .ef-segments{display:flex;flex-wrap:wrap;gap:2px;position:relative;isolation:isolate}
+.ef .ef-segments button{background:none;color:inherit;min-height:44px;padding:8px 18px;font-weight:700;border:none}
+.ef .ef-segments button[aria-pressed=true]{background:var(--key);color:#141414}
+.ef .ef-segments[data-ready] button[aria-pressed=true]{background:none}
+.ef .ef-segments:before{content:"";position:absolute;top:0;left:0;z-index:-1;width:var(--w,0);height:var(--h,0);transform:translate(var(--x,0),var(--y,0));background:var(--key);clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%)}
+.ef .ef-segments[data-ready]:before{transition:transform var(--ef-fade),width var(--ef-fade),height var(--ef-fade)}
+.ef .ef-segments button:focus-visible,.ef .ef-action:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.ef .ef-underline{display:block;position:relative;background:var(--sunken);border-bottom:1px solid var(--muted)}
+.ef .ef-underline input{color:var(--ink);background:none;width:100%;border:0;padding:12px}
+.ef .ef-underline:after{content:"";height:3px;background:var(--ink);position:absolute;inset:auto 0 -1px;transform:scaleX(0);transform-origin:left;transition:transform var(--ef-fade)}
+.ef .ef-underline:focus-within:after{transform:scaleX(1);transition-duration:var(--ef-slide)}
+.ef .ef-underline:has(input[aria-invalid=true]):after{transform:none;background:var(--danger)}
+.ef .ef-steps{display:flex;list-style:none;padding:0;gap:10px;counter-reset:step}
+.ef .ef-steps li{flex:1;position:relative;font-size:14px;counter-increment:step}
+.ef .ef-steps li:before{display:grid;place-items:center;width:26px;height:26px;border:1px solid;margin-bottom:5px;content:counter(step,decimal-leading-zero);font:13px var(--mono)}
+.ef .ef-steps li:not(:last-child):after{content:"";position:absolute;inset:13px 0 auto 34px;height:1px;background:var(--muted)}
+.ef .ef-steps [aria-current=step]:before{background:var(--key);color:#141414}
+.ef .ef-steps .done:before{background:var(--ink);color:var(--panel);content:"✓"}
+.ef .ef-stats{display:flex;flex-wrap:wrap;gap:18px;margin:20px 0}
+.ef .ef-stats div{border-left:3px solid;padding-left:12px;flex:1;min-width:86px}
+.ef .ef-stats dt{color:var(--muted);font-size:13px}
+.ef .ef-stats dd{font:700 clamp(25px,3vw,42px)/1.2 var(--mono);margin:0}
+.ef .ef-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(110px,100%),1fr));gap:16px;padding:8px 6px}
+.ef .ef-slot{--rank:var(--muted);position:relative;background:linear-gradient(transparent 55%,color-mix(in srgb,var(--rank) 22%,transparent)),var(--panel);border:1px solid var(--line);border-bottom:4px solid var(--rank);padding:7px;font-size:13px;text-align:left}
+.ef .ef-slot img{display:block;width:100%;max-height:118px}
+.ef .ef-slot small{display:block;font:700 12px var(--mono);margin-top:4px}
+.ef .ef-slot:hover{border-color:var(--ink)}
+.ef .ef-slot[aria-pressed=true]:after{content:"";position:absolute;inset:-7px;pointer-events:none;
+ background:linear-gradient(currentColor,currentColor) top left,linear-gradient(currentColor,currentColor) top right,linear-gradient(currentColor,currentColor) bottom left,linear-gradient(currentColor,currentColor) bottom right,linear-gradient(currentColor,currentColor) top left,linear-gradient(currentColor,currentColor) top right,linear-gradient(currentColor,currentColor) bottom left,linear-gradient(currentColor,currentColor) bottom right;
+ background-repeat:no-repeat;animation:ef-brackets var(--ef-fade) ease-out both}
+.ef .ef-slot:focus-visible{outline:2px dashed var(--ink);outline-offset:-3px}
+.ef .ef-dialog.ef-banner{border-top:none;padding:0 24px 22px;width:min(480px,92vw)}
+.ef .ef-banner:before{content:"";display:block;height:54px;margin:0 -24px 18px;background:var(--key) url("decoration/signal-banner.svg") right center/auto 100% repeat-x}
+.ef .ef-dialog.ef-wide{width:100vw;max-width:100vw;border-inline:0;padding-inline:max(22px,(100vw - 660px)/2)}
+.ef .ef-dialog:is(.ef-wide,.ef-banner)[open]{animation:ef-appear var(--ef-fade) both,ef-lift var(--ef-slide) ease-out both}
+.ef .ef-dialog:is(.ef-wide,.ef-banner)::backdrop{animation:ef-appear var(--ef-fade) both}
+.ef .ef-fill{transform-origin:left;animation:ef-grow var(--ef-fill) ease-out both}
+@keyframes ef-brackets{from{background-size:0 2px,0 2px,0 2px,0 2px,2px 0,2px 0,2px 0,2px 0}to{background-size:14px 2px,14px 2px,14px 2px,14px 2px,2px 14px,2px 14px,2px 14px,2px 14px}}
+@keyframes ef-lift{from{translate:0 8px}}
+@keyframes ef-slide{from{transform:translateX(-100%)}}
+@keyframes ef-turn{from{transform:rotate(-45deg)}}
+@keyframes ef-appear{from{opacity:0}}
+@keyframes ef-grow{from{transform:scaleX(0)}}
+.ef[data-motion=off],.ef[data-motion=light]{--ef-slide:0ms;--ef-fill:0ms}
+.ef[data-motion=off]{--ef-fade:0ms;--ef-tap:0ms}
+.ef:is([data-motion=off],[data-motion=light]) .ef-chapter :is(span,b):after,.ef:is([data-motion=off],[data-motion=light]) .ef-chapter span,.ef:is([data-motion=off],[data-motion=light]) .ef-chapter+h2{animation-delay:0s}
+@media(prefers-reduced-motion:reduce){
+ .ef{--ef-slide:0ms!important;--ef-fill:0ms!important;--ef-fade:0ms!important;--ef-tap:0ms!important}
+ .ef .ef-chapter b:after,.ef .ef-chapter span,.ef .ef-chapter+h2{animation-delay:0s}
+}
+@media(forced-colors:active){.ef .ef-slot[aria-pressed=true],.ef .ef-segments button[aria-pressed=true]{border:3px solid Highlight}}

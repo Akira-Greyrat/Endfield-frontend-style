@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round"><title>信号中继器</title>
+<defs>
+<linearGradient id="relay-shell" x2=".74" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.333" stop-color="#e6eced"/><stop offset="0.667" stop-color="#b6c3ce"/><stop offset="1" stop-color="#8495a7"/></linearGradient>
+<linearGradient id="relay-metal" x2="1" y2="0"><stop offset="0" stop-color="#8596a8"/><stop offset="0.2" stop-color="#f8fbfc"/><stop offset="0.4" stop-color="#c5cfd8"/><stop offset="0.6" stop-color="#899bad"/><stop offset="0.8" stop-color="#4a5a6b"/><stop offset="1" stop-color="#8795a9"/></linearGradient>
+<linearGradient id="relay-side" x2=".74" y2="1"><stop offset="0" stop-color="#738394"/><stop offset="0.5" stop-color="#3e4c5f"/><stop offset="1" stop-color="#283343"/></linearGradient>
+<linearGradient id="relay-graphite" x2=".74" y2="1"><stop offset="0" stop-color="#515e6c"/><stop offset="0.5" stop-color="#303d4c"/><stop offset="1" stop-color="#18212d"/></linearGradient>
+<linearGradient id="relay-band" x2="1" y2="0"><stop offset="0" stop-color="#293341"/><stop offset="0.2" stop-color="#657382"/><stop offset="0.4" stop-color="#323e4e"/><stop offset="0.6" stop-color="#192330"/><stop offset="0.8" stop-color="#101620"/><stop offset="1" stop-color="#424e5d"/></linearGradient>
+<linearGradient id="relay-signal" x2=".74" y2="1"><stop offset="0" stop-color="#fff6c2"/><stop offset="0.333" stop-color="#44e4ff"/><stop offset="0.667" stop-color="#44e4ff"/><stop offset="1" stop-color="#00749c"/></linearGradient>
+<radialGradient id="relay-glass" cx=".38" cy=".28" r=".77"><stop offset="0" stop-color="#ffffff"/><stop offset="0.333" stop-color="#44e4ff"/><stop offset="0.667" stop-color="#00749c"/><stop offset="1" stop-color="#151d38"/></radialGradient>
+</defs>
+<g transform="translate(-5 -3) rotate(-13 128 128)">
+<path d="M70 13H75l4 4V100l-4 4H70l-4 -4V17Z" fill="url(#relay-band)" stroke="#111820" stroke-width="3"/>
+<path d="M68 23h9" fill="none" stroke="#44e4ff" stroke-width="4"/>
+<path d="M64 67H81l4 4V99l-4 4H64l-4 -4V71Z" fill="url(#relay-metal)" stroke="#111820" stroke-width="3"/>
+<path d="M61 78H84l4 4V94l-4 4H61l-4 -4V82Z" fill="url(#relay-band)" stroke="#111820" stroke-width="2"/>
+<path d="M171 35H176l4 4V100l-4 4H171l-4 -4V39Z" fill="url(#relay-band)" stroke="#111820" stroke-width="3"/>
+<path d="M169 45h9" fill="none" stroke="#44e4ff" stroke-width="4"/>
+<path d="M165 67H182l4 4V99l-4 4H165l-4 -4V71Z" fill="url(#relay-metal)" stroke="#111820" stroke-width="3"/>
+<path d="M162 78H185l4 4V94l-4 4H162l-4 -4V82Z" fill="url(#relay-band)" stroke="#111820" stroke-width="2"/>
+<path d="M41 101 67 81H205L222 99V195L194 217 41 202Z" fill="url(#relay-side)" stroke="#111820" stroke-width="4"/>
+<path d="M41 102 67 81H205L186 103Z" fill="url(#relay-shell)" stroke="#111820" stroke-width="2"/>
+<path d="M89 85 98 77H134L143 85 134 93H90Z" fill="url(#relay-graphite)" stroke="#111820" stroke-width="2"/>
+<path d="M100 83h31" fill="none" stroke="#44e4ff" stroke-width="3"/>
+<path d="M51 98H181l15 15V205l-15 15H51l-15 -15V113Z" fill="url(#relay-shell)" stroke="#111820" stroke-width="4"/>
+<path d="M56 109H176l10 10V199l-10 10H56l-10 -10V119Z" fill="url(#relay-graphite)" stroke="#111820" stroke-width="3"/>
+<path d="M36 145H46V185H36ZM186 145H196V185H186Z" fill="url(#relay-signal)" stroke="#111820" stroke-width="2"/>
+<path d="M63 122H122l5 5V165l-5 5H63l-5 -5V127Z" fill="#111820" stroke="#9eafbf" stroke-width="2"/>
+<path d="M69 160v-6" fill="none" stroke="#44e4ff" stroke-width="8"/>
+<path d="M84 160v-13" fill="none" stroke="#44e4ff" stroke-width="8"/>
+<path d="M99 160v-20" fill="none" stroke="#44e4ff" stroke-width="8"/>
+<path d="M114 160v-27" fill="none" stroke="#44e4ff" stroke-width="8"/>
+<path d="M63 181h52" fill="none" stroke="#9eafbf" stroke-width="3"/>
+<path d="M63 190h52" fill="none" stroke="#9eafbf" stroke-width="3"/>
+<path d="M63 199h52" fill="none" stroke="#9eafbf" stroke-width="3"/>
+<g transform="translate(148 122) scale(1.15)">
+<path d="M0 14 7 0h4L4 14zm6 0L13 0h5l-2 3h-2L10 14zm6 0 3-6 4 6z" fill="#f6f9f9"/>
+</g>
+<ellipse cx="156" cy="177" rx="24" ry="24" fill="url(#relay-metal)" stroke="#111820" stroke-width="2.5"/>
+<ellipse cx="156" cy="177" rx="18" ry="18" fill="#111820"/>
+<ellipse cx="156" cy="177" rx="12" ry="12" fill="url(#relay-glass)" stroke="#44e4ff" stroke-width="2"/>
+<path d="M204 126l11 -8" fill="none" stroke="#111820" stroke-width="5"/>
+<path d="M204 138l11 -8" fill="none" stroke="#111820" stroke-width="5"/>
+<path d="M204 150l11 -8" fill="none" stroke="#111820" stroke-width="5"/>
+<path d="M204 162l11 -8" fill="none" stroke="#111820" stroke-width="5"/>
+<ellipse cx="49" cy="111" rx="3.5" ry="3.5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M47.25 112.75l3.5 -3.5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+<ellipse cx="49" cy="207" rx="3.5" ry="3.5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M47.25 208.75l3.5 -3.5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+<ellipse cx="183" cy="111" rx="3.5" ry="3.5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M181.25 112.75l3.5 -3.5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+<ellipse cx="183" cy="207" rx="3.5" ry="3.5" fill="#111820" stroke="#9eafbf" stroke-width="0.9"/>
+<path d="M181.25 208.75l3.5 -3.5" fill="none" stroke="#9eafbf" stroke-width="1.2"/>
+</g>
+</svg>

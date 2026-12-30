@@ -1,0 +1,13 @@
+/* Optional. The host still controls text, drag and disabled states. */
+@media(pointer:fine) and (forced-colors:none){
+  .ef[data-cursor=signal]{cursor:url("cursors/arrow.svg") 2 2,auto}
+  .ef[data-cursor=signal] :is(button:enabled,a[href],summary,.ef-choice,select:enabled,input[type=radio]:enabled,input[type=checkbox]:enabled){cursor:url("cursors/select.svg") 2 2,pointer}
+  .ef[data-cursor=signal] :is(input.ef-input,textarea,[contenteditable=true]){cursor:text}
+  .ef[data-cursor=signal] [data-cursor=grab]{cursor:url("cursors/grab.svg") 14 14,grab}
+  .ef[data-cursor=signal] [data-cursor=move]{cursor:url("cursors/move.svg") 14 14,move}
+  .ef[data-cursor=signal] [data-cursor=crosshair]{cursor:url("cursors/crosshair.svg") 14 14,crosshair}
+  .ef[data-cursor=signal] [data-cursor=resizeX]{cursor:url("cursors/resizeX.svg") 14 14,ew-resize}
+  .ef[data-cursor=signal] [data-cursor=resizeY]{cursor:url("cursors/resizeY.svg") 14 14,ns-resize}
+  .ef[data-cursor=signal] [data-cursor=blocked]{cursor:url("cursors/blocked.svg") 14 14,not-allowed}
+  .ef[data-cursor=signal] [data-cursor=system]{cursor:auto}
+}

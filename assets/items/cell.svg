@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round"><title>储能电芯</title>
+<defs>
+<linearGradient id="cell-shell" x2=".74" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.333" stop-color="#e6eced"/><stop offset="0.667" stop-color="#b6c3ce"/><stop offset="1" stop-color="#8495a7"/></linearGradient>
+<linearGradient id="cell-metal" x2="1" y2="0"><stop offset="0" stop-color="#8596a8"/><stop offset="0.2" stop-color="#f8fbfc"/><stop offset="0.4" stop-color="#c5cfd8"/><stop offset="0.6" stop-color="#899bad"/><stop offset="0.8" stop-color="#4a5a6b"/><stop offset="1" stop-color="#8795a9"/></linearGradient>
+<linearGradient id="cell-graphite" x2=".74" y2="1"><stop offset="0" stop-color="#515e6c"/><stop offset="0.5" stop-color="#303d4c"/><stop offset="1" stop-color="#18212d"/></linearGradient>
+<linearGradient id="cell-band" x2="1" y2="0"><stop offset="0" stop-color="#293341"/><stop offset="0.2" stop-color="#657382"/><stop offset="0.4" stop-color="#323e4e"/><stop offset="0.6" stop-color="#192330"/><stop offset="0.8" stop-color="#101620"/><stop offset="1" stop-color="#424e5d"/></linearGradient>
+<linearGradient id="cell-signal" x2=".74" y2="1"><stop offset="0" stop-color="#fff6c2"/><stop offset="0.333" stop-color="#ffdb37"/><stop offset="0.667" stop-color="#ffdb37"/><stop offset="1" stop-color="#b86714"/></linearGradient>
+</defs>
+<g transform="rotate(23 128 128)">
+<path d="M73 54H183V212A55 17 0 0 1 73 212Z" fill="url(#cell-band)" stroke="#111820" stroke-width="4"/>
+<path d="M74 199Q128 226 182 199V213Q128 243 74 213Z" fill="url(#cell-metal)" stroke="#111820" stroke-width="3"/>
+<path d="M75 69Q128 95 181 69V192Q128 220 75 192Z" fill="url(#cell-metal)" stroke="#111820" stroke-width="2"/>
+<path d="M80 79L92 83V195L80 191Z" fill="#f6f9f9" opacity="0.72"/>
+<path d="M153 83L168 80V196L153 201Z" fill="#34404d"/>
+<path d="M75 79Q128 104 181 79V100Q128 126 75 100Z" fill="url(#cell-signal)" stroke="#111820" stroke-width="2"/>
+<path d="M96 102L107 109H143L152 103V185L146 194Q126 198 104 193L96 184Z" fill="url(#cell-graphite)" stroke="#111820" stroke-width="3"/>
+<path d="M131 117 108 154H123L116 178 143 141H128Z" fill="#ffdb37"/>
+<path d="M158 125l6 -1" fill="none" stroke="#9eafbf" stroke-width="6"/>
+<path d="M158 138l6 -1" fill="none" stroke="#ffdb37" stroke-width="6"/>
+<path d="M158 151l6 -1" fill="none" stroke="#ffdb37" stroke-width="6"/>
+<path d="M158 164l6 -1" fill="none" stroke="#ffdb37" stroke-width="6"/>
+<path d="M107 188h31" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M70 49H186V70Q128 100 70 70Z" fill="url(#cell-band)" stroke="#111820" stroke-width="4"/>
+<path d="M77 60.25v9" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M85 62.25v9" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M93 64.25v9" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M159 65.25v9" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M167 63.25v9" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M175 61.25v9" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<ellipse cx="128" cy="49" rx="58" ry="20" fill="url(#cell-shell)" stroke="#111820" stroke-width="3"/>
+<ellipse cx="128" cy="48" rx="46" ry="14" fill="url(#cell-graphite)" stroke="#f6f9f9" stroke-width="2"/>
+<ellipse cx="128" cy="48" rx="36" ry="10" fill="#ffdb37"/>
+<path d="M104 34H152V47Q128 60 104 47Z" fill="url(#cell-metal)" stroke="#111820" stroke-width="2"/>
+<ellipse cx="128" cy="34" rx="24" ry="9" fill="url(#cell-shell)" stroke="#111820" stroke-width="2.6"/>
+<path d="M119 34h18M128 31v6" fill="none" stroke="#34404d" stroke-width="2.6"/>
+</g>
+</svg>

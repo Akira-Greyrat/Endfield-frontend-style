@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>远境物资台 · FIELD STOCK</title>
+<link rel="stylesheet" href="../../assets/endfield.css">
+<link rel="stylesheet" href="../../assets/endfield-ui.css">
+<link rel="stylesheet" href="stock.css">
+<script defer src="../../assets/endfield-motion.js"></script>
+<script defer src="../../assets/endfield-effects.js"></script>
+<script defer src="../../assets/endfield-audio.js"></script>
+<script defer src="ledger.js"></script><script defer src="app.js"></script>
+</head><body class="ef">
+<header><div class="wrap">
+<b><img src="../../assets/brand/mark.svg" alt="" width="35">远境物资台</b>
+<nav aria-label="工作区"><a href="#home">总览</a><a href="#items">物资库</a><a href="#batch">出入库</a><a href="#log">流水</a></nav>
+<div class="ef-group"><select id="book" aria-label="选择账本"><option value="demo">示例账本</option><option value="mine">我的账本</option></select><button id="settings">设置</button></div>
+</div></header>
+<main class="wrap">
+<div id="warning" role="alert" hidden></div>
+<div class="line heading"><div><div class="ef-label" id="eyebrow">FIELD STOCK</div><h1 class="ef-title" tabindex="-1"></h1></div>
+<div class="ef-group"><button class="ef-action" id="new">新增物资</button><button class="ef-action primary" id="quick">登记出入库 ↗</button></div></div>
+<section id="home">
+<div class="hero"><div class="hero-info"><span class="code">STOCK / BALANCE</span><h2>库存总量</h2><strong id="total"></strong> 件
+<div class="meter"><i></i></div><div id="status"></div></div></div>
+<dl class="ef-stats" id="metrics"></dl>
+<div class="pair">
+<article><div class="line"><h2>补货提醒</h2><button class="link" id="more">查看全部 ↗</button></div><div id="warnings"></div></article>
+<article><div class="line"><h2>最近流水</h2><a class="link" href="#log">全部流水 ↗</a></div><div id="recent"></div></article>
+</div></section>
+<section id="items" hidden>
+<div class="filters"><label class="ef-underline"><input type="search" id="search" placeholder="查找名称、分类或编号" aria-label="查找物资"></label>
+<select id="group" aria-label="分类"></select>
+<select id="order" aria-label="排序"><option value="code">编号升序</option><option value="low">余量从少到多</option><option value="high">余量从多到少</option></select>
+<label class="ef-choice"><input type="checkbox" id="short">仅需补货</label></div>
+<div class="line"><span id="matches" role="status"></span><button id="exportItems" class="link">导出筛选结果 CSV ↓</button></div>
+<div class="inventory"><div><div id="cards"></div><div id="pages" class="line"><button id="prev" class="ef-action">上一页</button><span id="pageNum"></span><button id="next" class="ef-action">下一页</button></div></div><aside id="details"></aside></div>
+</section>
+<section id="batch" hidden>
+<div class="pair">
+<article><h2>新建单据</h2>
+<form id="batchForm"><div class="ef-group"><label class="ef-choice"><input type="radio" name="direction" value="1" checked>入库</label>
+<label class="ef-choice"><input type="radio" name="direction" value="-1">出库</label></div>
+<label>每行输入编号和数量，重复编号自动合并<textarea class="ef-input" id="lines" required maxlength="45000" placeholder="A01, 3&#10;B02, 8" rows="7"></textarea></label>
+<div class="line"><button class="link" type="button" id="sample">填入示例</button><label class="link file">读取 CSV<input id="csvFile" type="file" accept=".csv,.txt,.tsv"></label></div>
+<label>备注<input class="ef-input" id="note" maxlength="80" placeholder="用途、项目或经手人"></label>
+<button class="ef-action primary" id="post">核对并提交</button></form></article>
+<article><h2>变更预览</h2><p class="muted">数量为正整数。整单校验通过后才会记账。</p><div id="preview" aria-live="polite"></div></article>
+</div></section>
+<section id="log" hidden>
+<div class="filters"><label class="ef-underline"><input type="search" id="logSearch" placeholder="筛选单号、物资、备注" aria-label="查找流水"></label>
+<select id="direction" aria-label="方向"><option value="0">全部流水</option><option value="1">入库</option><option value="-1">出库</option></select>
+<button class="ef-action" id="undo">撤销上一单</button><button class="link" id="exportLog">导出流水 CSV ↓</button></div>
+<article><div id="journal"></div><button id="loadMore" class="ef-action">显示更多</button></article></section>
+<footer class="line"><span id="saveStatus"></span><div class="ef-group"><button id="backup" class="link">备份 JSON</button><label class="link file">恢复备份<input id="restore" type="file" accept=".json"></label></div></footer>
+</main>
+<dialog id="itemDialog" class="ef-dialog ef-banner" aria-labelledby="itemTitle"><h2 id="itemTitle">新增物资</h2>
+<form id="create"><label>编号<input name="code" class="ef-input" maxlength="24" placeholder="如 Z01" required></label>
+<label>名称<input name="name" class="ef-input" maxlength="40" required></label>
+<label>分类<select name="icon" class="ef-input"></select></label>
+<div class="pair"><label>期初数量<input type="number" name="start" class="ef-input" required value="0" min="0" max="9999999"></label><label>预警线<input type="number" name="min" class="ef-input" required value="5" min="0" max="9999999"></label></div>
+<p class="error" role="alert"></p><div class="ef-group"><button class="ef-action light" type="button" data-close>取消</button><button class="ef-action primary">保存物资</button></div></form></dialog>
+<dialog class="ef-dialog" id="prefs" aria-labelledby="prefsTitle"><h2 id="prefsTitle">外观与反馈</h2><form id="styleForm">
+<label>配色<select class="ef-input" name="tone"><option value="signal">信号黄</option><option value="gold">工业金</option><option value="orange">暖橙</option></select></label>
+<label class="ef-choice"><input type="checkbox" name="dark" role="switch">深色主题</label>
+<label class="ef-choice"><input type="checkbox" name="motion" role="switch">动效和点击准星</label>
+<label class="ef-choice"><input type="checkbox" name="audio" role="switch">操作音效</label>
+<div class="ef-group"><button class="ef-action light" type="button" data-close>取消</button><button class="ef-action primary">应用设置</button></div></form></dialog>
+<dialog id="confirm" class="ef-dialog ef-banner" aria-labelledby="ask"><h2 id="ask"></h2><p id="explain"></p>
+<div class="ef-group"><button class="ef-action light" data-close autofocus>取消</button><button class="ef-action primary" id="accept">确认</button></div></dialog>
+<div id="toast" role="status"></div><noscript>请启用 JavaScript 后使用本地账本。</noscript>
+</body></html>

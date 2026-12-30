@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round"><title>导线卷</title>
+<defs>
+<linearGradient id="spool-shell" x2=".74" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.333" stop-color="#e6eced"/><stop offset="0.667" stop-color="#b6c3ce"/><stop offset="1" stop-color="#8495a7"/></linearGradient>
+<linearGradient id="spool-metal" x2="1" y2="0"><stop offset="0" stop-color="#8596a8"/><stop offset="0.2" stop-color="#f8fbfc"/><stop offset="0.4" stop-color="#c5cfd8"/><stop offset="0.6" stop-color="#899bad"/><stop offset="0.8" stop-color="#4a5a6b"/><stop offset="1" stop-color="#8795a9"/></linearGradient>
+<linearGradient id="spool-edge" x2=".74" y2="1"><stop offset="0" stop-color="#e8f5ff"/><stop offset="0.333" stop-color="#90a1af"/><stop offset="0.667" stop-color="#48586c"/><stop offset="1" stop-color="#66788b"/></linearGradient>
+<linearGradient id="spool-band" x2="1" y2="0"><stop offset="0" stop-color="#293341"/><stop offset="0.2" stop-color="#657382"/><stop offset="0.4" stop-color="#323e4e"/><stop offset="0.6" stop-color="#192330"/><stop offset="0.8" stop-color="#101620"/><stop offset="1" stop-color="#424e5d"/></linearGradient>
+<linearGradient id="spool-copper" x2="1" y2="0"><stop offset="0" stop-color="#ab3818"/><stop offset="0.167" stop-color="#ff9543"/><stop offset="0.333" stop-color="#ffe0a1"/><stop offset="0.5" stop-color="#ff8c2d"/><stop offset="0.667" stop-color="#eb5b13"/><stop offset="0.833" stop-color="#932415"/><stop offset="1" stop-color="#d8490f"/></linearGradient>
+</defs>
+<g transform="rotate(31 128 128)">
+<path d="M48 183H208V201A80 29 0 0 1 48 201Z" fill="url(#spool-band)" stroke="#111820" stroke-width="4"/>
+<ellipse cx="128" cy="183" rx="80" ry="29" fill="url(#spool-edge)" stroke="#111820" stroke-width="3"/>
+<ellipse cx="128" cy="185" rx="72" ry="24" fill="#111820"/>
+<path d="M65 59H191V180Q128 220 65 180Z" fill="#aa411c" stroke="#111820" stroke-width="2"/>
+<path d="M65 179Q128 218 191 179" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 179Q128 218 191 179" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 184q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 171Q128 210 191 171" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 171Q128 210 191 171" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 176q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 163Q128 202 191 163" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 163Q128 202 191 163" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 168q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 155Q128 194 191 155" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 155Q128 194 191 155" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 160q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 147Q128 186 191 147" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 147Q128 186 191 147" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 152q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 139Q128 178 191 139" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 139Q128 178 191 139" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 144q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 131Q128 170 191 131" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 131Q128 170 191 131" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 136q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 123Q128 162 191 123" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 123Q128 162 191 123" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 128q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 115Q128 154 191 115" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 115Q128 154 191 115" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 120q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 107Q128 146 191 107" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 107Q128 146 191 107" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 112q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 99Q128 138 191 99" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 99Q128 138 191 99" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 104q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 91Q128 130 191 91" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 91Q128 130 191 91" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 96q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 83Q128 122 191 83" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 83Q128 122 191 83" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 88q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M65 75Q128 114 191 75" fill="none" stroke="#77210f" stroke-width="11"/>
+<path d="M65 75Q128 114 191 75" fill="none" stroke="url(#spool-copper)" stroke-width="8"/>
+<path d="M78 80q21 10 44 12" fill="none" stroke="#fff4c7" stroke-width="1.6" opacity="0.72"/>
+<path d="M48 52H208V71A80 29 0 0 1 48 71Z" fill="url(#spool-band)" stroke="#111820" stroke-width="4"/>
+<ellipse cx="128" cy="52" rx="80" ry="29" fill="url(#spool-shell)" stroke="#111820" stroke-width="3.5"/>
+<ellipse cx="128" cy="52" rx="65" ry="22" fill="url(#spool-edge)" stroke="#f6f9f9" stroke-width="1.5"/>
+<g transform="translate(128 52) scale(1 .34) rotate(0)">
+<path d="M32 -8 61 -12V12L32 8Z" fill="#f6f9f9"/>
+</g>
+<g transform="translate(128 52) scale(1 .34) rotate(60)">
+<path d="M32 -8 61 -12V12L32 8Z" fill="#f6f9f9"/>
+</g>
+<g transform="translate(128 52) scale(1 .34) rotate(120)">
+<path d="M32 -8 61 -12V12L32 8Z" fill="#f6f9f9"/>
+</g>
+<g transform="translate(128 52) scale(1 .34) rotate(180)">
+<path d="M32 -8 61 -12V12L32 8Z" fill="#f6f9f9"/>
+</g>
+<g transform="translate(128 52) scale(1 .34) rotate(240)">
+<path d="M32 -8 61 -12V12L32 8Z" fill="#f6f9f9"/>
+</g>
+<g transform="translate(128 52) scale(1 .34) rotate(300)">
+<path d="M32 -8 61 -12V12L32 8Z" fill="#f6f9f9"/>
+</g>
+<ellipse cx="128" cy="52" rx="40" ry="15" fill="url(#spool-metal)" stroke="#111820" stroke-width="2"/>
+<ellipse cx="128" cy="51" rx="27" ry="10" fill="url(#spool-band)" stroke="#111820" stroke-width="2"/>
+<ellipse cx="128" cy="55" rx="19" ry="5" fill="#111820"/>
+<path d="M56 73.76902714755981v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M68 79.85882134968598v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M80 83.6v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M92 86.11177098431386v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M104 87.75635843825754v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M116 88.694521909935v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M128 89.0v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M140 88.694521909935v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M152 87.75635843825754v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M164 86.11177098431386v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M176 83.6v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M188 79.85882134968598v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M200 73.76902714755981v6" fill="none" stroke="#9eafbf" stroke-width="2"/>
+<path d="M180 152C210 147 213 123 208 114Q202 99 215 86" fill="none" stroke="#111820" stroke-width="12"/>
+<path d="M180 152C210 147 213 123 208 114Q202 99 215 86" fill="none" stroke="#ffa556" stroke-width="7"/>
+<path d="M205 86 215 70 229 80 217 95Z" fill="url(#spool-metal)" stroke="#111820" stroke-width="3"/>
+</g>
+</svg>
