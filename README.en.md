@@ -1,4 +1,4 @@
-![Endfield Frontend Style • v1.3.1](docs/media/banner.png)
+![Endfield Frontend Style](docs/media/banner.png)
 
 <p align="center">
   <a href="README.md">简体中文</a> &nbsp; / &nbsp;
@@ -59,6 +59,20 @@ For manual integration, add `.ef` to the target container and load the [base CSS
 | [Title builder](examples/brand-lab.html) | Edit a title and subtitle, then export a transparent SVG or a 2× PNG |
 | [Asset library](examples/media-lab.html) | Browse two landscapes, 26 interface icons and eight cursors, and audition seven sound effects |
 
+## Desktop titles and click feedback
+
+![Window wordmark, bilingual headings and three color options](docs/media/desktop-title.png)
+
+In the [desktop template](templates/desktop-title/index.html), switch palettes, open the dialog and press the test button to see the hexagonal reticle. The [title styles](assets/endfield-desktop.css) and [click script](assets/endfield-click.js) can be used separately.
+
+## v1.4.0 · North Ridge survey · desktop and mobile
+
+[Offline template](templates/survey/index.html) · [Integration guide](references/responsive.md) · [Theme tokens](assets/tokens.json)
+
+![Generated contours and ordered stops in the survey planner](docs/media/survey.png)
+
+Select station **05**, add it to the route, then move it up one stop. The route, straight-line distance and cumulative gain between stops update together. Details open in a side panel or a bottom sheet. Export the route as CSV. All terrain and station data are simulated.
+
 ## Field Stock
 
 The [standalone inventory app](examples/field-stock/index.html) has a sample ledger with **72 items in eight categories** and an empty personal ledger. In the sample ledger, search for `A01`, select **出库** (stock out) and paste these three lines.
@@ -105,6 +119,8 @@ These checks use Python 3.10+ and Node.js. The browser examples run without Node
 ```sh
 python scripts/validate_assets.py
 python scripts/generate_items.py --check
+python scripts/export_tokens.py --check
+node scripts/contours.test.cjs
 node examples/field-stock/ledger.test.cjs
 ```
 

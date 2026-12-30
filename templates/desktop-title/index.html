@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桌面标题与点击反馈</title>
+<link rel="stylesheet" href="../../assets/endfield.css">
+<link rel="stylesheet" href="../../assets/endfield-desktop.css">
+<style>
+  body { margin: 0; min-height: 100vh; }
+  main { max-width: 930px; margin: clamp(24px, 8vh, 80px) auto; padding: 0 5vw; }
+  .ef-titlebar { padding-right: 10px; }
+  .ef-titlebar-drag { background: linear-gradient(to right,var(--rail) 0 45px,transparent 45px); padding-left: 12px; }
+  .ef .ef-titlebar button { min-height: 32px; padding: 5px 10px; }
+  .ef-panel { margin-top: 26px; }
+  .ef .ef-choice input[role=switch]::after { justify-self: start; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  .tones { margin: 22px 0; justify-content: flex-start; gap: 8px; }
+  .ef .tones button { padding: 8px 12px; }
+  .ef .tones button[aria-pressed=true] { --face: var(--key); --type: #111; }
+  .note { color: var(--muted); margin-bottom: 0; font-size: 14px; }
+  dialog { padding: 24px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); }
+  dialog::backdrop { background: #1118; }
+  @media (max-width: 440px) { .ef-titlebar-version { display: none; } }
+</style>
+<body class="ef" data-theme="light" data-tone="signal">
+<header class="ef-titlebar">
+  <div class="ef-titlebar-drag">
+    <img class="ef-titlebar-logo" src="wordmark.svg" alt="声之轨迹 · Trail of Voices" draggable="false">
+    <span class="ef-titlebar-version">0.7.1</span>
+  </div>
+  <button class="ef-btn" id="theme">切换深色</button>
+</header>
+<main class="ef-heading-area">
+  <h1 class="ef-heading">
+    <span class="ef-heading-label" aria-hidden="true" lang="en">
+      <svg viewBox="0 0 36 14" fill="none">
+        <path fill="currentColor" d="M0 0h36v14H0z"/>
+        <path stroke="var(--ink)" stroke-width="1.7" d="M23 2.5 32 11m-8 0h8V3"/>
+      </svg>
+      Settings
+    </span>
+    设置
+  </h1>
+  <section class="ef-panel">
+    <div class="row">
+      <h2 class="ef-heading">
+        <span class="ef-heading-label" aria-hidden="true" lang="en">
+          <svg viewBox="0 0 36 14" fill="none">
+        <path fill="currentColor" d="M0 0h36v14H0z"/>
+        <path stroke="var(--ink)" stroke-width="1.7" d="M23 2.5 32 11m-8 0h8V3"/>
+      </svg>
+          Appearance
+        </span>
+        界面外观
+      </h2>
+      <label class="ef-choice">点击光效 <input id="click" type="checkbox" role="switch" checked></label>
+    </div>
+    <div class="row tones" role="group" aria-label="主题配色">
+      <button class="ef-btn" data-key="signal" aria-pressed="true">信号黄</button>
+      <button class="ef-btn" data-key="gold" aria-pressed="false">工业金</button>
+      <button class="ef-btn" data-key="orange" aria-pressed="false">暖橙</button>
+    </div>
+    <div class="row">
+      <button class="ef-btn primary" id="preview">预览弹窗</button>
+      <button class="ef-btn" disabled>不可用</button>
+    </div>
+    <p class="note" role="status"></p>
+  </section>
+</main>
+<dialog aria-label="点击光效预览">
+  <p>点击下方按钮可在弹窗内预览六角准星。</p>
+  <div class="row">
+    <button class="ef-btn primary" id="count">试按</button>
+    <button class="ef-btn" id="close">关闭</button>
+  </div>
+</dialog>
+<script src="../../assets/endfield-click.js"></script>
+<script>
+  const root = document.body
+  const get = selector => document.querySelector(selector)
+  const motion = matchMedia('(prefers-reduced-motion: reduce), (forced-colors: active)')
+  let dispose, count = 0
+  function sync() {
+    dispose?.()
+    const enabled = get('#click').checked && !motion.matches
+    dispose = enabled ? EFClick.mount(root) : undefined
+    get('.note').textContent = motion.matches ? '系统已暂停动效。'
+      : enabled ? '点击按钮查看准星。关闭光效后，按钮仍可正常操作。' : '已关闭点击光效。'
+  }
+  get('#click').onchange = sync
+  motion.addEventListener('change', sync)
+  window.addEventListener('pagehide', () => dispose?.())
+  window.addEventListener('pageshow', sync)
+  get('#theme').onclick = e => {
+    const dark = root.dataset.theme === 'light'
+    root.dataset.theme = dark ? 'dark' : 'light'
+    e.currentTarget.textContent = dark ? '切换浅色' : '切换深色'
+  }
+  const tones = document.querySelectorAll('[data-key]')
+  for (const button of tones) button.onclick = () => {
+    root.dataset.tone = button.dataset.key
+    for (const option of tones) option.setAttribute('aria-pressed', String(option === button))
+  }
+  get('#preview').onclick = () => get('dialog').showModal()
+  get('#count').onclick = e => { e.currentTarget.textContent = '试按 × ' + (++count) }
+  get('#close').onclick = () => get('dialog').close()
+</script>
+</body>
+</html>

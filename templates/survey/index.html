@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>北岭巡检 · FIELDKIT</title>
+<link rel="stylesheet" href="../../assets/endfield.css">
+<link rel="stylesheet" href="../../assets/endfield-ui.css">
+<link rel="stylesheet" href="../../assets/endfield-touch.css">
+<link rel="stylesheet" href="survey.css">
+<script defer src="../../assets/endfield-ui.js"></script>
+<script defer src="../../assets/endfield-contours.js"></script>
+<script defer src="survey.js"></script>
+</head>
+<body class="ef" data-theme="light">
+<header>
+  <svg aria-hidden="true" viewBox="0 0 40 32" width="40"><path fill="currentColor" d="M0 30 16 2h8L8 30zm13 0L29 2h8L21 30zm13 0 7-12 7 12z"/></svg>
+  <b>FIELDKIT</b><span>巡检路线</span>
+  <button id="lines" aria-pressed="true">等高线</button>
+  <button id="night" aria-pressed="false" aria-label="深色模式"><svg aria-hidden="true" width="21" viewBox="0 0 24 24"><path d="M11 2A10 10 0 1 0 22 13 9 9 0 0 1 11 2Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+</header>
+<main>
+  <section class="map" aria-label="北岭示意地图，选择编号查看站点">
+    <div class="geo">
+      <svg viewBox="0 0 800 600" aria-hidden="true">
+        <g id="relief" transform="translate(-320 -520)" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path id="minor" opacity=".20"/><path id="major" stroke-width="1.7" opacity=".42"/>
+        </g>
+        <path class="river" d="M-15 335Q134 410 235 333T412 292Q510 295 550 209T820 179"/>
+        <polyline id="under" fill="none" stroke="#171819" stroke-width="8" stroke-linejoin="round"/>
+        <polyline id="trace" fill="none" stroke="var(--key)" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+      <div id="pins"></div>
+    </div>
+    <div class="stamp">NORTH RIDGE &nbsp; / &nbsp; 06</div>
+    <div class="north" aria-hidden="true">N</div>
+    <div class="scale">1 km</div><small>模拟地形</small>
+  </section>
+  <section class="planner" aria-label="编辑巡检顺序">
+    <div class="ef-label">FIELD SURVEY &nbsp; / &nbsp; 06</div>
+    <h1>北岭巡检</h1>
+    <div class="metrics" role="status">
+      <div>线路总长<strong><span id="km"></span> <small>km</small></strong></div>
+      <div>站间累计上升<strong><span id="up"></span> <small>m</small></strong></div>
+    </div>
+    <div class="ef-segments ef-dock" role="group" aria-label="站点列表">
+      <button aria-pressed="true" data-list="plan">巡检顺序</button>
+      <button aria-pressed="false" data-list="all">全部站点</button>
+    </div>
+    <ol id="list"></ol>
+    <footer><button id="reset">还原示例</button><button id="export" class="ef-trigger">导出路线 CSV</button></footer>
+    <p id="status" role="status"></p>
+    <noscript>请允许本地 JavaScript 以查看地形和编辑路线。</noscript>
+  </section>
+</main>
+<dialog class="ef-sheet" aria-labelledby="station">
+  <div class="pair"><span class="ef-label" id="code"></span><button class="ef-dial" id="close" aria-label="关闭" autofocus>×</button></div>
+  <h2 id="station"></h2>
+  <p id="desc"></p>
+  <dl><dt>模拟海拔</dt><dd id="alt"></dd><dt>网格坐标</dt><dd id="xy"></dd><dt>巡检顺序</dt><dd id="order" aria-live="polite"></dd></dl>
+  <div class="pair" id="move"><button id="earlier">提前一站</button><button id="later">延后一站</button></div>
+  <div class="commit"><button class="ef-ring" id="toggle"></button></div>
+</dialog>
+</body>
+</html>

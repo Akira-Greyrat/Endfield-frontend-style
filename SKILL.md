@@ -1,6 +1,6 @@
 ---
 name: endfield-frontend-style
-description: 为网页、桌面应用、WebView 或 HUD 设计和改造《明日方舟：终末地》风格的界面。用于用户指定终末地、Endfield 工业风、终末地信号黄、工业终端风格或官网分节、游戏仓库、原生 C/C++ 指针特效、离线物资台、场景切换、相关组件、背景、标题、界面音效、点击特效和转场的任务。普通前端开发或仅讨论游戏时无需触发。
+description: 为网页、移动端、桌面应用、WebView 或 HUD 设计和改造《明日方舟：终末地》风格的界面。用于用户指定终末地、Endfield 工业风、终末地信号黄、工业终端风格或官网分节、游戏仓库、原生 C/C++ 指针特效、离线物资台、场景切换、相关组件、背景、标题、界面音效、点击特效和转场的任务。普通前端开发或仅讨论游戏时无需触发。
 ---
 
 # 终末地前端风格
@@ -8,6 +8,8 @@ description: 为网页、桌面应用、WebView 或 HUD 设计和改造《明日
 先确认目标页面的主任务与现有技术栈。保留数据接口、业务动作、快捷键、可访问语义和已有的主题偏好。选择适合当前信息密度的规则，用产品的真实标题、图标和数据，不要把示例的 FIELDKIT、地形图、设备读数或编号套到无关页面。
 
 ## 按任务选资源
+
+- 手机、平板、触控终端或跨平台移植先读[响应式交互与参数](references/responsive.md)。按可用空间选择侧栏或底部面板。需要程序化等高线、地图选点、列表联动时见[巡检路线](templates/survey/index.html)。跨端颜色、时长和缓动取自[参数表](assets/tokens.json)。
 
 - 原生应用内点击、长按、拖尾与图形后端接入见[原生特效 SDK](references/native-click.md)。按宿主选择 C ABI、C++、CPU 离屏位图、D3D11 或 OpenGL 兼容上下文。保留窗口输入与系统动效偏好。
 - 需要业务流程、批量处理、账本持久化、备份和报表时，读[完整应用范例](references/field-stock.md)。已有服务端时沿用原数据源，不用示例账本替换生产数据。
@@ -28,7 +30,8 @@ description: 为网页、桌面应用、WebView 或 HUD 设计和改造《明日
 - 根据[主题组合](references/variant-system.md)选择配色与运动强度。切换或替换数据前检查[可中断转场](references/transitions.md)，避免旧结果覆盖新值。
 - 页面有多层路由或筛选时读[导航](references/navigation.md)。确认、设置与保存失败读[弹窗](references/popups.md)。
 - 先用[素材索引](references/assets.md)定位原图，再读[场景与卡片](references/background-and-cards.md)。图片与边饰用[表面样式](assets/endfield-surface.css)，不要给每个区域铺背景。
-- 需要自定义标题时读[标记与标题](references/brand-logo.md)。[图标规范](references/icon-design.md)和[指针反馈](references/pointer-effects.md)提供功能 ID、热点和挂载方式。
+- 桌面标题栏和模块页头读[标记与标题](references/brand-logo.md)。中文品牌字在前，英文压在末端白块下沿。页内用右下箭头与英文上标，简体中文主标题在下。已有品牌资产和用户内容保留原样。
+- 图标按[图标规范](references/icon-design.md)接入。控件点击可用[六角准星](references/pointer-effects.md)的轻量 DOM 方案，和全屏画布按区域择一。标题与准星可分别复用[桌面样式](assets/endfield-desktop.css)和[点击脚本](assets/endfield-click.js)。
 - 需要声音时读[音效与事件](references/audio.md)，用[声音脚本](assets/endfield-audio.js)按需接入。默认静音，提供显式开关。按需映射音效，播放失败时保留视觉反馈。
 
 ## 可移植资源与验收入口
@@ -37,6 +40,7 @@ description: 为网页、桌面应用、WebView 或 HUD 设计和改造《明日
 
 | 需要核对 | 可直接打开 |
 |---|---|
+| 地图选点、调整站序、窄屏面板与 CSV 导出 | [北岭巡检](templates/survey/index.html) |
 | 业务总览、检索、出入库、冲销、备份与导出 | [远境物资台](examples/field-stock/index.html) |
 | 原生交互、渲染和测试 | [FieldFX 源码与构建](assets/FieldFX/README.md) |
 | 预览、搜索、还原、应用与设置 | [桌面方案](examples/demo.html) |
@@ -44,6 +48,7 @@ description: 为网页、桌面应用、WebView 或 HUD 设计和改造《明日
 | 启动、唤醒、滑动、长按、描边、点击、拖尾等 17 条时间轴 | [动效实验室](examples/motion-lab.html) |
 | 查看两幅原图、纹理、图标、指针和试听七段音效 | [素材库](examples/media-lab.html) |
 | 编辑中英文标题，导出透明 SVG 和两倍 PNG | [标志工坊](examples/brand-lab.html) |
+| 标题栏字标、双行标题、三种配色和六角点击光效 | [桌面标题与点击反馈](templates/desktop-title/index.html) |
 | 实际计时、暂停、恢复、记录和导出 | [专注计时](examples/focus.html) |
 | 五类场景、标题入场和按钮变体 | [场景对照](examples/surfaces.html) |
 | 分类、检索、排序、物资详情、步骤、领用与撤销 | [物资仓库](examples/depot.html) |

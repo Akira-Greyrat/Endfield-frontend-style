@@ -1,4 +1,4 @@
 interface:
   display_name: "终末地前端风格"
-  short_description: "以终末地工业风设计或改造网页、桌面工具与 HUD，含原生特效 SDK、五类场景与离线应用"
+  short_description: "以终末地工业风设计或改造网页、移动端、桌面工具与 HUD，含原生特效 SDK、五类场景与离线应用"
   default_prompt: "用 $endfield-frontend-style 改造现有界面，保留业务流程，统一组件、状态反馈和转场。"

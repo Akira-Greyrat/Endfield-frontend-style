@@ -1,5 +1,7 @@
 """Check the distributed skill on disk. Python 3.10+, no external packages."""
 from pathlib import Path
+import json
+from export_tokens import build
 import re
 import struct
 import wave
@@ -37,6 +39,14 @@ def main():
         for name in re.findall(r"""url\(["']?([^"')]+)""", read(css)):
             local(css.parent, name)
 
+    for template in ("survey", "desktop-title"):
+        folder = ROOT / "templates" / template
+        for name in re.findall(r'(?:href|src)="([^"]+)"', read(folder / "index.html")):
+            local(folder, name)
+    wordmark = ET.parse(ROOT / "templates/desktop-title/wordmark.svg").getroot()
+    check(wordmark.get("viewBox") == "0 0 176 32" and wordmark.find("{*}title") is not None,
+          "Check desktop wordmark bounds and accessible title")
+    check(build() == json.loads(read(ASSETS / "tokens.json")), "Stale tokens.json")
     app = EXAMPLES / "field-stock"
     for name in re.findall(r'(?:href|src)="([^"]+)"', read(app / "index.html")):
         local(app, name)
@@ -96,7 +106,7 @@ def main():
             header = path.read_bytes()[:128]
             check(header.startswith(b"OggS") and b"OpusHead" in header, name)
     local(ASSETS / "audio" / "ui", "LICENSE")
-    print(f"PASS: {len(pages)} labs, 1 app, native sources, {len(tracks)} tracks, {len(inventory)} items, {len(paths)} icons, {len(sounds)} sounds, local links and media")
+    print(f"PASS: {len(pages)} labs, 1 app, survey and desktop templates, theme tokens, native sources, {len(tracks)} tracks, {len(inventory)} items, {len(paths)} icons, {len(sounds)} sounds, local links and media")
 
 
 if __name__ == "__main__":

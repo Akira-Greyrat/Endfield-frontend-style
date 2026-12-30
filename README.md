@@ -1,4 +1,4 @@
-![Endfield Frontend Style • v1.3.1](docs/media/banner.png)
+![Endfield Frontend Style](docs/media/banner.png)
 
 <p align="center">
   <a href="README.md">简体中文</a> &nbsp; / &nbsp;
@@ -59,6 +59,20 @@ python -m http.server 8765 --bind 127.0.0.1
 | [标志工坊](examples/brand-lab.html) | 编辑中英文标题，导出透明 SVG 或两倍 PNG |
 | [素材库](examples/media-lab.html) | 查看两幅场景、26 个功能图标、8 种指针，试听 7 段音效 |
 
+## 桌面标题与点击反馈
+
+![窗口字标、双行标题和三套配色](docs/media/desktop-title.png)
+
+在[桌面模板](templates/desktop-title/index.html)中切换配色，打开弹窗后点击「试按」查看六角准星。可分别接入[标题样式](assets/endfield-desktop.css)和[点击脚本](assets/endfield-click.js)。
+
+## v1.4.0 · 北岭巡检 · 桌面与移动端
+
+[打开离线模板](templates/survey/index.html)　·　[组件与跨端接入](references/responsive.md)　·　[六套明暗配色参数](assets/tokens.json)
+
+![北岭巡检的程序化等高线和站点顺序](docs/media/survey.png)
+
+选择 **05 风机平台**，加入路线，再提前一站。地图、站间直线距离和累计上升会同步更新。窄屏从底部打开详情，桌面使用侧栏。可导出 CSV。地形与站点都是模拟数据。
+
 ## 远境物资台
 
 [独立应用](examples/field-stock/index.html)提供 **8 类、72 种示例物资**和一册空白个人账本。搜索 `A01`，选择出库，再粘贴下面三行。
@@ -105,6 +119,8 @@ python scripts/render_fieldfx.py sdk/bin/fieldfx_c.dll preview.mp4
 ```sh
 python scripts/validate_assets.py
 python scripts/generate_items.py --check
+python scripts/export_tokens.py --check
+node scripts/contours.test.cjs
 node examples/field-stock/ledger.test.cjs
 ```
 

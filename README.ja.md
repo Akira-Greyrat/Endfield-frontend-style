@@ -1,4 +1,4 @@
-![Endfield Frontend Style • v1.3.1](docs/media/banner.png)
+![Endfield Frontend Style](docs/media/banner.png)
 
 <p align="center">
   <a href="README.md">简体中文</a> &nbsp; / &nbsp;
@@ -59,6 +59,20 @@ python -m http.server 8765 --bind 127.0.0.1
 | [ロゴ工房](examples/brand-lab.html) | タイトルと英字の副題を編集し、透明背景の SVG または 2 倍解像度の PNG で保存 |
 | [素材ライブラリ](examples/media-lab.html) | 背景 2 点、機能アイコン 26 点、カーソル 8 点の閲覧と効果音 7 点の試聴 |
 
+## デスクトップの見出しとクリック効果
+
+![タイトルバーのロゴ、二段の見出し、3 種類の配色](docs/media/desktop-title.png)
+
+[デスクトップテンプレート](templates/desktop-title/index.html)で配色を切り替え、ダイアログを開いて「试按」を押すと、六角形の照準が表示されます。[見出しのスタイル](assets/endfield-desktop.css)と[クリック用スクリプト](assets/endfield-click.js)は個別に利用できます。
+
+## v1.4.0 · 北嶺の巡回ルート · PC とモバイル
+
+[オフラインテンプレート](templates/survey/index.html) · [導入ガイド](references/responsive.md) · [配色と動きの設定値](assets/tokens.json)
+
+![等高線と巡回地点の順序](docs/media/survey.png)
+
+地点 **05** をルートに追加し、順番を一つ前に移すと、経路、地点間の直線距離の合計、累積上昇量が更新されます。詳細は PC ではサイドパネル、狭い画面ではボトムシートで開きます。ルートは CSV に書き出せます。地形と地点は架空のものです。
+
 ## 資材管理アプリ「遠境物資台」
 
 [独立アプリ](examples/field-stock/index.html)には **8 分類・72 品目**のサンプル台帳と、空の個人用台帳があります。サンプル台帳で `A01` を検索し、「出库」を選んで次の 3 行を貼り付けてみてください。
@@ -105,6 +119,8 @@ python scripts/render_fieldfx.py sdk/bin/fieldfx_c.dll preview.mp4
 ```sh
 python scripts/validate_assets.py
 python scripts/generate_items.py --check
+python scripts/export_tokens.py --check
+node scripts/contours.test.cjs
 node examples/field-stock/ledger.test.cjs
 ```
 

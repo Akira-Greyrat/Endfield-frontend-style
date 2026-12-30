@@ -1,0 +1,130 @@
+/* Optional desktop chrome. Load after endfield.css. */
+.ef .ef-titlebar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  background: var(--panel);
+  box-shadow: inset 0 -1px var(--line);
+}
+.ef .ef-titlebar-drag {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+}
+.ef .ef-titlebar-logo {
+  display: block;
+  box-sizing: border-box;
+  width: 202px;
+  min-width: 0;
+  height: 100%;
+  padding: 8px 24px 8px 2px;
+  object-fit: contain;
+  pointer-events: none;
+  background: var(--rail);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%);
+}
+.ef .ef-titlebar-version {
+  flex: none;
+  padding: 3px 5px;
+  font: bold 12px var(--mono);
+  color: var(--panel);
+  background: var(--ink);
+  pointer-events: none;
+}
+
+/* Measure the work area, not the full window. */
+.ef .ef-heading-area { container-type: inline-size; }
+.ef .ef-heading {
+  margin: 0;
+  max-width: 100%;
+  color: var(--ink);
+  font: 800 24px/1.25 var(--sans);
+  overflow-wrap: anywhere;
+}
+.ef .ef-heading-label {
+  display: flex;
+  align-items: center;
+  gap: .45em;
+  margin-bottom: 4px;
+  font: 600 14px/1.1 "Segoe UI", Arial, sans-serif;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+  user-select: none;
+}
+.ef .ef-heading-label svg {
+  flex: none;
+  height: 1em;
+  width: auto;
+  box-sizing: content-box;
+  color: color-mix(in srgb, var(--ink) 16%, var(--bg));
+  border-left: 3px solid var(--key);
+}
+.ef h2.ef-heading { font-size: 20px; }
+.ef h2.ef-heading .ef-heading-label { font-size: 12px; color: var(--muted); }
+@container (width < 780px) {
+  .ef h1.ef-heading { font-size: 21px; }
+  .ef h1.ef-heading .ef-heading-label { font-size: 12px; }
+}
+.ef h1.ef-heading.ef-heading-hero { font-size: clamp(26px, 3.3cqi, 35px); }
+.ef .ef-heading.ef-heading-hero .ef-heading-label { font-size: clamp(16px, 1.8cqi, 19px); margin-bottom: 7px; }
+
+/* The ring and the six ticks share the pointer hotspot. */
+.ef-click-burst {
+  position: fixed;
+  display: block;
+  margin: 0;
+  padding: 0;
+  z-index: 2147483647;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  color: var(--ef-click-color, #fffa00);
+  filter: drop-shadow(0 0 1px #111) drop-shadow(0 0 3px currentColor);
+}
+.ef-click-burst::before, .ef-click-burst::after {
+  content: '';
+  position: absolute;
+  background: currentColor;
+}
+.ef-click-burst::before {
+  inset: -21px;
+  clip-path: polygon(evenodd, 50% 0, 94% 25%, 94% 75%, 50% 100%, 6% 75%, 6% 25%, 50% 0,
+    50% 5%, 10% 28%, 10% 72%, 50% 95%, 90% 72%, 90% 28%, 50% 5%);
+  animation: ef-click-lock 420ms cubic-bezier(.15,.7,.25,1) both;
+}
+.ef-click-burst::after {
+  inset: -6px;
+  clip-path: polygon(43% 0,57% 0,57% 43%,100% 43%,100% 57%,57% 57%,57% 100%,43% 100%,43% 57%,0 57%,0 43%,43% 43%);
+  animation: ef-click-lock 250ms ease-out both;
+}
+.ef-click-burst i {
+  position: absolute;
+  left: -1px;
+  top: -4px;
+  width: 2px;
+  height: 8px;
+  background: currentColor;
+  animation: ef-click-tick 420ms ease-out both;
+}
+.ef-click-burst i:nth-child(2) { rotate: 60deg; }
+.ef-click-burst i:nth-child(3) { rotate: 120deg; }
+.ef-click-burst i:nth-child(4) { rotate: 180deg; }
+.ef-click-burst i:nth-child(5) { rotate: 240deg; }
+.ef-click-burst i:nth-child(6) { rotate: 300deg; }
+@keyframes ef-click-lock {
+  from { transform: scale(.25); }
+  42% { opacity: 1; }
+  to { transform: scale(1.18); opacity: 0; }
+}
+@keyframes ef-click-tick {
+  from { transform: translateY(-10px); }
+  to { transform: translateY(-34px) scaleY(.25); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .ef-click-burst { display: none; }
+}
