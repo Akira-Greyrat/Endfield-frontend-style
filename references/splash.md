@@ -1,6 +1,6 @@
 # 北岭开屏
 
-[播放信号黄版](../templates/survey/index.html?splash=1) · [播放暖橙版](../templates/survey/index.html?splash=orange) · [模板接线](../templates/survey/opening.js)
+[播放信号黄版](../templates/survey/index.html?splash=1) · [播放暖橙版](../templates/survey/index.html?splash=orange) · [1080p 视频](../docs/media/splash.mp4) · [模板接线](../templates/survey/opening.js)
 
 直接打开[巡检模板](../templates/survey/index.html)，按顶部的播放键重播。浏览器地址末尾加 `?splash=1` 可在进入页面时播放，`?splash=orange` 改用暖橙。模板默认直接进入业务页。系统减少动态效果或强制色彩下，播放键隐藏。
 
@@ -14,7 +14,7 @@
 | 2740–3680 | 副标题与两侧定位点落定，底部时间尺走完 |
 | 3680–4500 | 两侧斜切幕板分离，露出宿主页面 |
 
-开屏本身持续 4.5 秒。
+开屏本身持续 4.5 秒。无声视频末尾保留 0.6 秒的巡检界面。播放无需下载视频。
 
 底部数值表示开幕前的演出进度，与请求、登录和资源加载无关。业务界面应当独立初始化。每次主动调用播放一次，刷新、路由切换或唤醒是否重播由宿主决定。启动时已有弹窗则不覆盖。
 

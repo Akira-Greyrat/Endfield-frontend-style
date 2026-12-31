@@ -41,7 +41,7 @@ description: 为网页、移动端、桌面应用、WebView 或 HUD 设计和改
 
 | 需要核对 | 可直接打开 |
 |---|---|
-| 4.5 秒北岭开屏、跳过和重播 | [启动预览](templates/survey/index.html?splash=1) |
+| 4.5 秒北岭开屏、跳过和重播 | [启动预览](templates/survey/index.html?splash=1) · [视频](docs/media/splash.mp4) |
 | 地图选点、调整站序、窄屏面板与 CSV 导出 | [北岭巡检](templates/survey/index.html) |
 | 业务总览、检索、出入库、冲销、备份与导出 | [远境物资台](examples/field-stock/index.html) |
 | 原生交互、渲染和测试 | [FieldFX 源码与构建](assets/FieldFX/README.md) |

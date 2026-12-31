@@ -48,6 +48,7 @@ def main():
     order = ["../../assets/endfield-motion.js", "../../assets/endfield-splash.js", "opening.js"]
     check([s for s in scripts if s in order] == order, "Check splash script order")
     check('id="opening"' in survey, "Missing splash replay control")
+    local(ROOT, "docs/media/splash.mp4")
     wordmark = ET.parse(ROOT / "templates/desktop-title/wordmark.svg").getroot()
     check(wordmark.get("viewBox") == "0 0 176 32" and wordmark.find("{*}title") is not None,
           "Check desktop wordmark bounds and accessible title")
