@@ -22,6 +22,14 @@
 
 每两秒切换一次配色。单击触发六边形准星和双环，按住一秒蓄满刻度，移动时保留 240 ms 的轨迹。输入只来自宿主窗口。
 
+## 北岭开屏
+
+[![山脊扫描、准星锁定、字标展开与斜切揭幕](docs/media/splash.gif)](docs/media/splash.mp4)
+
+**[观看开屏视频 · 1080p / 60 fps](docs/media/splash.mp4)** · [接入与定制](references/splash.md) · [开屏脚本](assets/endfield-splash.js)
+
+解压后打开[巡检模板](templates/survey/index.html)，点击顶栏的播放键体验 **4.5 秒**开屏。按 Esc 或点击「跳过」即可进入地图。地址末尾加 `?splash=1` 自动播放，改为 `?splash=orange` 切换暖橙。系统开启减少动态效果时，页面直接显示地图。
+
 ## 先试一个页面
 
 解压后直接打开 [场景对照](examples/surfaces.html)，用同一幅图比较桌面、官网、游戏、云游戏入口和宣传版式。网页示例无需安装 npm 依赖。GitHub 中的 HTML 链接指向源码，在本机可用以下命令预览。

@@ -22,6 +22,14 @@ The Windows x64 build of `fieldfx_c.dll` rendered every frame. Python supplied p
 
 The palette changes every two seconds. A click expands a hexagonal reticle and two rings. A one-second hold fills the dial. Pointer movement leaves a 240 ms trail. The library takes input from the host window.
 
+## North Ridge opening
+
+[![A ridge scan locks onto the logo before two diagonal shutters reveal the map](docs/media/splash.gif)](docs/media/splash.mp4)
+
+**[Watch the opening · 1080p / 60 fps](docs/media/splash.mp4)** · [Integration guide](references/splash.md) · [Opening script](assets/endfield-splash.js)
+
+Open the [survey template](templates/survey/index.html) locally and use the play button in the header to start the **4.5-second** opening. Press Esc or select Skip to go straight to the map. Append `?splash=1` to play on launch or `?splash=orange` for the orange variant. Reduced motion takes you directly to the map.
+
 ## Try a page
 
 Unzip the project and open [Surface comparison](examples/surfaces.html) in a browser. The same image appears in five layouts, covering desktop tools, editorial sites, in-game menus, cloud gaming and promotional pages. No npm install is required. HTML links on GitHub show source files. To run the pages locally, use these commands.
