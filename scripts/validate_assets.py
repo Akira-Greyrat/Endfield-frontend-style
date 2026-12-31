@@ -24,7 +24,7 @@ def read(path):
 def local(parent, name):
     if name.startswith(("https://", "http://", "#")):
         return
-    path = (parent / name.split("#")[0]).resolve()
+    path = (parent / name.split("#")[0].split("?")[0]).resolve()
     check(path.is_relative_to(ROOT) and path.is_file(), f"Missing or outside package: {path}")
     while path != ROOT:
         check(path.name in {p.name for p in path.parent.iterdir()}, f"Case mismatch: {path}")
@@ -43,6 +43,11 @@ def main():
         folder = ROOT / "templates" / template
         for name in re.findall(r'(?:href|src)="([^"]+)"', read(folder / "index.html")):
             local(folder, name)
+    survey = read(ROOT / "templates/survey/index.html")
+    scripts = re.findall(r'<script[^>]* src="([^"]+)"', survey)
+    order = ["../../assets/endfield-motion.js", "../../assets/endfield-splash.js", "opening.js"]
+    check([s for s in scripts if s in order] == order, "Check splash script order")
+    check('id="opening"' in survey, "Missing splash replay control")
     wordmark = ET.parse(ROOT / "templates/desktop-title/wordmark.svg").getroot()
     check(wordmark.get("viewBox") == "0 0 176 32" and wordmark.find("{*}title") is not None,
           "Check desktop wordmark bounds and accessible title")
